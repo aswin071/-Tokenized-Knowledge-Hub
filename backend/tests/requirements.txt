@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+web3
+ipfshttpclient
+python-dotenv
+eth-account
+motor          # If using MongoDB instead of Postgres
